@@ -1,4 +1,4 @@
-﻿namespace: lu04et
+namespace: lu04et
 
 python:
   image:
@@ -29,7 +29,7 @@ nginx:
   service:
     type: NodePort
     port: 80
-    nodePort: 30080
+    nodePort: 30180
   resources:
     requests:
       cpu: "50m"
