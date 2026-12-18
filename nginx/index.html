@@ -1,0 +1,11 @@
+﻿<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Kubernetes Homework</title></head>
+<body>
+  <h1>Kubernetes Homework</h1>
+  <button onclick="fetch('/api/message').then(r=>r.text()).then(t=>out.textContent=t)">Message</button>
+  <button onclick="fetch('/api/info').then(r=>r.text()).then(t=>out.textContent=t)">Info</button>
+  <button onclick="fetch('/api/compute?seconds=3').then(r=>r.text()).then(t=>out.textContent=t)">Compute</button>
+  <pre id="out"></pre>
+</body>
+</html>
